@@ -1,0 +1,4 @@
+Model,SQL Query
+Gold SQL,"SELECT T1.contestant_number, T1.contestant_name FROM contestants AS T1 JOIN votes AS T2 ON T1.contestant_number = T2.contestant_number GROUP BY T1.contestant_number ORDER BY COUNT(*) LIMIT 1"
+Original Model,"INSERT INTO votes VALUES ('1', '2', '3', '4', '5', '6', '7', '8', '9', '10'); INSERT INTO contestants VALUES ('1', 'A'), ('2', 'B'), ('3', 'C'), ('4', 'D'), ('5', 'E'), ('6', 'F'), ('7', 'G'), ('8', 'H'), ('9', 'I'), ('10', 'J');"
+QLoRA Fine-tuned,"SELECT T1.contestant_number, T1.contestant_name FROM contestants AS T1 JOIN votes AS T2 ON T1.contestant_number = T2.contestant_number GROUP BY T1.contestant_number ORDER BY COUNT(*) LIMIT 1;"

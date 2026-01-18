@@ -1,0 +1,11 @@
+Metric,Original Model,Fine-tuned Model,Improvement
+Exact Match Accuracy,0.0000,0.8000,∞
+Token Overlap,0.2371,0.9766,311.95%
+Component Accuracy,0.0667,0.9200,1280.00%
+Execution Accuracy,0.5400,1.0000,85.19%
+SELECT Accuracy,0.0667,0.9167,1275.00%
+FROM Accuracy,0.1000,0.9933,893.33%
+WHERE Accuracy,0.0920,0.9647,948.43%
+JOIN Accuracy,0.0000,0.9286,∞
+GROUP BY Accuracy,0.0000,1.0000,∞
+ORDER BY Accuracy,0.0000,1.0000,∞
